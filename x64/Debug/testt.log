@@ -1,0 +1,77 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (testt.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  Deck.cpp
+C:\Users\Asus\source\repos\testt\testt\Deck.h(11,8): error C3646: 'trumpinitializer': unknown override specifier
+  (compiling source file 'Deck.cpp')
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.h(11,24): error C2059: syntax error: '('
+  (compiling source file 'Deck.cpp')
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.h(11,52): error C2238: unexpected token(s) preceding ';'
+  (compiling source file 'Deck.cpp')
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.h(12,7): error C2065: 'string': undeclared identifier
+  (compiling source file 'Deck.cpp')
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.h(12,15): error C2065: 'Card': undeclared identifier
+  (compiling source file 'Deck.cpp')
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.h(12,3): error C7568: argument list missing after assumed function template 'map'
+  (compiling source file 'Deck.cpp')
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.h(13,11): error C2065: 'string': undeclared identifier
+  (compiling source file 'Deck.cpp')
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.h(13,3): error C7568: argument list missing after assumed function template 'vector'
+  (compiling source file 'Deck.cpp')
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.h(14,11): error C2065: 'string': undeclared identifier
+  (compiling source file 'Deck.cpp')
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.h(14,3): error C7568: argument list missing after assumed function template 'vector'
+  (compiling source file 'Deck.cpp')
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.h(18,8): error C2065: 'string': undeclared identifier
+  (compiling source file 'Deck.cpp')
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.h(18,16): error C2065: 'Card': undeclared identifier
+  (compiling source file 'Deck.cpp')
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.h(18,3): error C7568: argument list missing after assumed function template 'map'
+  (compiling source file 'Deck.cpp')
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.h(19,11): error C2065: 'string': undeclared identifier
+  (compiling source file 'Deck.cpp')
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.h(19,3): error C7568: argument list missing after assumed function template 'vector'
+  (compiling source file 'Deck.cpp')
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.h(19,19): error C2535: '<error type> Deck::dealer(void)': member function already defined or declared
+  (compiling source file 'Deck.cpp')
+      C:\Users\Asus\source\repos\testt\testt\Deck.h(14,19):
+      see declaration of 'Deck::dealer'
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.cpp(14,12): error C2039: 'trumpinitializer': is not a member of 'Deck'
+      C:\Users\Asus\source\repos\testt\testt\Deck.h(8,7):
+      see declaration of 'Deck'
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.cpp(93,25): error C2556: 'std::map<std::string,Card,std::less<std::string>,std::allocator<std::pair<const std::string,Card>>> Deck::cardsinitializer(void)': overloaded function differs only by return type from '<error type> Deck::cardsinitializer(void)'
+      C:\Users\Asus\source\repos\testt\testt\Deck.h(12,21):
+      see declaration of 'Deck::cardsinitializer'
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.cpp(93,25): error C2371: 'Deck::cardsinitializer': redefinition; different basic types
+      C:\Users\Asus\source\repos\testt\testt\Deck.h(12,21):
+      see declaration of 'Deck::cardsinitializer'
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.cpp(139,23): error C2039: 'deckshuffler': is not a member of 'Deck'
+      C:\Users\Asus\source\repos\testt\testt\Deck.h(8,7):
+      see declaration of 'Deck'
+  
+C:\Users\Asus\source\repos\testt\testt\Deck.cpp(141,36): error C3861: 'cardsinitializer': identifier not found
+C:\Users\Asus\source\repos\testt\testt\Deck.cpp(156,17): error C2653: 'deck': is not a class or namespace name
+  main.cpp
+C:\Users\Asus\source\repos\testt\testt\Deck.h(19,19): error C2535: 'std::vector<std::string,std::allocator<std::string>> Deck::dealer(void)': member function already defined or declared
+  (compiling source file 'main.cpp')
+      C:\Users\Asus\source\repos\testt\testt\Deck.h(14,19):
+      see declaration of 'Deck::dealer'
+  
+  Generating Code...
